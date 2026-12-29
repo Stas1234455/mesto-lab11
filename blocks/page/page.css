@@ -1,0 +1,4 @@
+.page { margin: 0; min-width: 320px; background: #000; color: #fff; font-family: Inter, Arial, sans-serif; font-weight: 400; -webkit-font-smoothing: antialiased; }
+.page * { box-sizing: border-box; }
+.page button { font: inherit; }
+.page button:focus-visible, .page a:focus-visible { outline: 2px solid #71a9ff; outline-offset: 4px; }

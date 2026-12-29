@@ -1,0 +1,2 @@
+.popup__input { width: 100%; padding: 0 0 9px; margin: 0 0 30px; font: 400 14px/1.2 Inter, Arial, sans-serif; color: #000; border: 0; border-bottom: 1px solid rgba(0, 0, 0, .2); border-radius: 0; background: transparent; }
+.popup__input:focus { outline: none; border-bottom-color: #000; }

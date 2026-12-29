@@ -1,0 +1,3 @@
+.card__like { flex: 0 0 24px; width: 24px; height: 24px; display: grid; place-items: center; padding: 0; border: 0; background: transparent; color: #000; cursor: pointer; font-size: 26px !important; line-height: 1; font-family: Arial, sans-serif !important; }
+.card__like::before { content: "♡"; }
+.card__like:hover { opacity: .5; }
