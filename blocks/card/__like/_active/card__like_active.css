@@ -1,0 +1,1 @@
+.card__like_active::before { content: "♥"; }

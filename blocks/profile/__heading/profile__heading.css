@@ -1,0 +1,2 @@
+.profile__heading { display: flex; align-items: baseline; gap: 18px; min-width: 0; }
+@media (max-width: 620px) { .profile__heading { justify-content: center; gap: 10px; } }

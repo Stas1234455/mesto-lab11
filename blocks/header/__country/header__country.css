@@ -1,0 +1,2 @@
+.header__country { position: absolute; top: 0; right: 0; font-size: 10px; line-height: 1; letter-spacing: 0; }
+@media (max-width: 620px) { .header__country { font-size: 8px; } }

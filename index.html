@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mesto — фотографии красивых мест и путешествий.">
+  <title>Mesto — места России</title>
+  <link rel="stylesheet" href="./pages/index.css">
+  <script src="./scripts/index.js" defer></script>
+</head>
+<body class="page">
+  <header class="header">
+    <a class="header__logo" href="./" aria-label="Mesto Russia, главная">Mesto<span class="header__country">Russia</span></a>
+  </header>
+  <main class="content">
+    <section class="profile" aria-label="Профиль">
+      <img class="profile__avatar" src="./images/avatar.jpg" alt="Аватар исследователя" width="120" height="120">
+      <div class="profile__info">
+        <div class="profile__heading">
+          <h1 class="profile__name" id="user-name">Жак-Ив Кусто</h1>
+          <button class="profile__edit-button" id="edit-profile-button" type="button" aria-label="Редактировать профиль" title="Редактировать профиль">✎</button>
+        </div>
+        <p class="profile__occupation" id="user-occupation">Исследователь океана</p>
+      </div>
+      <button class="profile__add-button" type="button" aria-label="Добавить место (будет доступно в следующей версии)" title="Добавление карточек не входит в эту лабораторную" disabled></button>
+    </section>
+    <section class="cards" aria-label="Фотографии мест">
+        <article class="card">
+          <img class="card__image" src="./images/karachaevsk.jpg" alt="Старинный каменный храм в горах" width="282" height="282">
+          <div class="card__description">
+            <h2 class="card__title" title="Карачаевск">Карачаевск</h2>
+            <button class="card__like" type="button" aria-label="Нравится: Карачаевск" aria-pressed="false"></button>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="./images/elbrus.jpg" alt="Заснеженная вершина Эльбруса" width="282" height="282">
+          <div class="card__description">
+            <h2 class="card__title" title="Гора Эльбрус">Гора Эльбрус</h2>
+            <button class="card__like" type="button" aria-label="Нравится: Гора Эльбрус" aria-pressed="false"></button>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="./images/dombay.jpg" alt="Горные вершины над лесом" width="282" height="282">
+          <div class="card__description">
+            <h2 class="card__title" title="Домбай">Домбай</h2>
+            <button class="card__like" type="button" aria-label="Нравится: Домбай" aria-pressed="false"></button>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="./images/arkhyz.jpg" alt="Зелёная долина Архыза" width="282" height="282">
+          <div class="card__description">
+            <h2 class="card__title" title="Архыз">Архыз</h2>
+            <button class="card__like" type="button" aria-label="Нравится: Архыз" aria-pressed="false"></button>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="./images/baduk.jpg" alt="Горное озеро среди хвойного леса" width="282" height="282">
+          <div class="card__description">
+            <h2 class="card__title" title="Бадукские озёра">Бадукские озёра</h2>
+            <button class="card__like" type="button" aria-label="Нравится: Бадукские озёра" aria-pressed="false"></button>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="./images/karachay.jpg" alt="Горный посёлок в окружении лесов" width="282" height="282">
+          <div class="card__description">
+            <h2 class="card__title" title="Карачаево-Черкессия">Карачаево-Черкессия</h2>
+            <button class="card__like" type="button" aria-label="Нравится: Карачаево-Черкессия" aria-pressed="false"></button>
+          </div>
+        </article>
+    </section>
+  </main>
+  <footer class="footer">
+    <p class="footer__copyright">© 2026 Mesto Russia</p>
+  </footer>
+
+  <div class="popup" id="edit-popup" aria-hidden="true">
+    <section class="popup__container" role="dialog" aria-modal="true" aria-labelledby="edit-title">
+      <button class="popup__close-button" id="edit-popup-close-button" type="button" aria-label="Закрыть"></button>
+      <h2 class="popup__title" id="edit-title">Редактировать профиль</h2>
+      <form class="popup__form" id="edit-profile-form">
+        <input class="popup__input" id="user-name-input" type="text" name="name" placeholder="Имя" aria-label="Имя" maxlength="100" required>
+        <input class="popup__input" id="user-occupation-input" type="text" name="occupation" placeholder="О себе" aria-label="О себе" maxlength="150" required>
+        <button class="popup__save-button" type="submit">Сохранить</button>
+      </form>
+    </section>
+  </div>
+</body>
+</html>
