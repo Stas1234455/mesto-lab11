@@ -1,0 +1,5 @@
+.popup__close-button { position: absolute; top: -40px; right: -40px; width: 32px; height: 32px; border: 0; padding: 0; background: transparent; cursor: pointer; }
+.popup__close-button::before, .popup__close-button::after { content: ""; position: absolute; top: 50%; left: 50%; height: 3px; width: 40px; background: #fff; transform: translate(-50%, -50%) rotate(45deg); }
+.popup__close-button::after { transform: translate(-50%, -50%) rotate(-45deg); }
+.popup__close-button:hover { opacity: .6; }
+@media (max-width: 620px) { .popup__close-button { top: -36px; right: 0; width: 20px; height: 20px; } .popup__close-button::before, .popup__close-button::after { width: 25px; height: 2px; } }

@@ -1,0 +1,2 @@
+.profile__occupation { margin: 7px 0 0; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 18px; line-height: 1.22; }
+@media (max-width: 620px) { .profile__occupation { margin-top: 8px; font-size: 14px; } }

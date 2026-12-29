@@ -1,0 +1,2 @@
+.header__logo { position: relative; display: inline-block; text-decoration: none; color: #fff; font-size: 36px; line-height: 1; letter-spacing: -.8px; padding-right: 36px; }
+@media (max-width: 620px) { .header__logo { font-size: 27px; padding-right: 27px; } }

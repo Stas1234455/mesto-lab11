@@ -1,0 +1,2 @@
+.footer { width: calc(100% - 60px); max-width: 880px; margin: 0 auto; padding: 66px 0 60px; }
+@media (max-width: 620px) { .footer { width: calc(100% - 38px); max-width: 282px; padding: 48px 0 36px; } }

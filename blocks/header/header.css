@@ -1,0 +1,2 @@
+.header { max-width: 880px; width: calc(100% - 60px); margin: 0 auto; padding: 40px 0 39px; border-bottom: 1px solid rgba(84, 84, 84, .7); }
+@media (max-width: 620px) { .header { width: 100%; padding: 27px 27px 31px; } }
